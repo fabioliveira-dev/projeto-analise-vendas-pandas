@@ -1,27 +1,29 @@
-# 📊 Dashboard de Análise de Vendas
+# 📊 Pipeline de ETL e Dashboard de Vendas (Python & Pandas)
 
-Projeto de End-to-End Data Engineering e Visualização de Dados, focado em transformar planilhas de vendas dispersas em inteligência de negócio.
+Este projeto demonstra a construção de um pipeline completo de dados, desde a extração de bases brutas até a visualização de insights estratégicos para o setor de varejo.
 
-## 🚀 O Projeto
-Este projeto simula um cenário real corporativo: a integração de diversas bases de dados (arquivos CSV) de filiais de vendas, limpeza dos dados (Data Cleaning) e geração de relatórios gerenciais interativos.
-
-**Funcionalidades:**
-- **ETL (Extração, Transformação e Carga):** Leitura automatizada de múltiplos arquivos CSV usando `os` e `pandas`.
-- **Tratamento de Dados:** Remoção de colunas inúteis, tratamento de nulos e criação de colunas calculadas (Faturamento).
-- **Dashboard Interativo:** Visualização gráfica dinâmica utilizando `Plotly Express`.
+## 🎯 Problema de Negócio
+Bases de vendas brutas costumam conter inconsistências (valores nulos, tipos incorretos e outliers) que impedem uma tomada de decisão precisa. O objetivo aqui foi realizar o saneamento desses dados e calcular indicadores-chave (KPIs) como faturamento total e ticket médio.
 
 ## 🛠️ Tecnologias Utilizadas
-- **Python 3.12**
-- **Pandas** (Manipulação e Análise de Dados)
-- **Plotly** (Visualização Interativa)
-- **Git/GitHub** (Versionamento)
+*   **Linguagem:** Python.
+*   **Manipulação de Dados:** Pandas e NumPy.
+*   **Visualização:** Plotly para gráficos interativos e Dashboards.
+*   **Ambiente:** Jupyter Notebook para análise exploratória.
 
-## 📂 Estrutura do Projeto
-- `analise_vendas_dashboard.ipynb`: O pipeline completo (Notebook).
-- `requirements.txt`: Lista de dependências para reprodução do ambiente.
-- `Vendas/`: Pasta contendo os datasets fictícios para teste.
+## 🏗️ Etapas do Pipeline (ETL)
+1.  **Extração:** Carga de arquivos CSV/Excel contendo o histórico de vendas.
+2.  **Transformação (Data Cleaning):**
+    *   Tratamento de valores ausentes e conversão de tipos de dados.
+    *   Filtragem de outliers que distorciam a média de vendas.
+    *   Criação de novas colunas calculadas (ex: Margem de Lucro e CMV).
+3.  **Carga/Visualização:** Exportação do dataset limpo e geração de um dashboard interativo para análise de performance por região e produto.
 
-## 📦 Como Executar
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/fabioliveira-dev/projeto-analise-vendas-pandas.git](https://github.com/fabioliveira-dev/projeto-analise-vendas-pandas.git)
+## 📈 Resultados Obtidos
+*   Identificação dos produtos com maior margem de contribuição.
+*   Automação do relatório mensal que antes era feito manualmente no Excel.
+*   Base de dados 100% saneada e pronta para integração com ferramentas de BI.
+
+---
+**Fabio de Oliveira**  
+*Estudante de ADS na Unimar | Foco em Engenharia de Dados*
